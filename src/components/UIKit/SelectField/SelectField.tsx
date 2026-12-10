@@ -3,7 +3,7 @@ import type { SelectFieldProps, SelectOptionItem, DomRect } from './TSelectField
 import type { RenderFC } from '@ts/Forms'
 import { Controller } from 'react-hook-form'
 import { createPortal } from 'react-dom'
-import useFormElements from '@hooks/useFormElements'
+import { useFormElements } from '@hooks'
 import clsx from 'clsx'
 import { hasItem } from '@utils'
 import ChevronDown from '@assets/svg/chevron-down.svg?react'

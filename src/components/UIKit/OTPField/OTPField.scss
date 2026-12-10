@@ -1,0 +1,46 @@
+@use '@styles/mixins' as *;
+
+.otp-field {
+  position: relative;
+  width: fit-content;
+
+  &__wrapper {
+    display: flex;
+    cursor: text;
+    direction: ltr;
+    margin-bottom: 8px;
+  }
+
+  &__input {
+    pointer-events: none;
+    text-align: center;
+    background-color: var(--color-background-300);
+    padding: 0;
+    border-radius: 18px;
+    @include create-square(56px);
+
+    &:focus {
+      border: 1px solid var(--color-fg);
+    }
+
+    &:not(:last-child) {
+      margin-right: 12px;
+    }
+
+    &:disabled {
+      border-color: var(--color-text-t6);
+      color: var(--color-text-t6);
+      opacity: 0.7;
+    }
+
+    &.control__input--error {
+      border-radius: 18px;
+      border: 1px solid var(--color-error);
+
+      &:focus {
+        border-radius: 18px;
+        border: 1px solid var(--color-error);
+      }
+    }
+  }
+}

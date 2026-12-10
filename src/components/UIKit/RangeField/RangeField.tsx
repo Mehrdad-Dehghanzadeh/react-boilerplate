@@ -11,7 +11,7 @@ import type { RenderFC } from '@ts/Forms'
 import { Controller } from 'react-hook-form'
 import { createPortal } from 'react-dom'
 import clsx from 'clsx'
-import useFormElements from '@hooks/useFormElements'
+import { useFormElements } from '@hooks'
 import './RangeField.scss'
 
 export const RangeField: FC<RangeFieldProps> = ({

@@ -13,6 +13,9 @@ export * from './RangeField/TRangeField'
 export * from './PriceField/PriceField'
 export * from './PriceField/TPriceField'
 
+export * from './OTPField/OTPField'
+export * from './OTPField/TOTPField'
+
 export * from './Chip/Chip'
 export * from './Chip/TChip'
 

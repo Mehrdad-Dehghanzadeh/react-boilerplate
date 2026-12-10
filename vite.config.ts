@@ -23,7 +23,8 @@ export default defineConfig({
       '@Roots': path.resolve(__dirname, './src/components/Roots'),
       '@assets': path.resolve(__dirname, './src/assets'),
       '@layouts': path.resolve(__dirname, './src/layouts'),
-      '@ts': path.resolve(__dirname, './src/ts')
+      '@ts': path.resolve(__dirname, './src/ts'),
+      "@pages": path.resolve(__dirname, './src/pages')
     }
   },
 
